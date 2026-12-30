@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+<title id="t">Evergreen SEO Writer</title>
+<desc id="d">Write SEO articles that don't go out of date. An article page is scanned: stable facts stay in the main text and changing facts sit in a dated section.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9fafb"/><stop offset="1" stop-color="#eceef0"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6a52" stop-opacity="0"/><stop offset="1" stop-color="#ff6a52" stop-opacity=".34"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#101214" opacity=".09"/></pattern>
+<clipPath id="page"><rect x="838" y="40" width="352" height="320" rx="16"/></clipPath>
+</defs>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.scan{animation:scan 5s ease-in-out infinite alternate}
+.cur{animation:cur 1.1s steps(1) infinite}
+.ring{animation:ring 2.5s ease-in-out infinite alternate}
+@keyframes scan{from{transform:translateY(-60px)}to{transform:translateY(262px)}}
+@keyframes cur{50%{opacity:0}}
+@keyframes ring{from{stroke-opacity:.35}to{stroke-opacity:1}}
+@media (prefers-reduced-motion:reduce){.scan,.cur,.ring{animation:none}}
+</style>
+<rect width="1280" height="400" rx="20" fill="url(#bg)"/>
+<rect width="1280" height="400" rx="20" fill="url(#grid)"/>
+<g class="s">
+<text x="72" y="146" font-size="60" font-weight="700" letter-spacing="-1.2" fill="#101214">Evergreen SEO Writer</text>
+<text x="72" y="200" font-size="27" fill="#5b6067">Write SEO articles that don't go out of date.</text>
+</g>
+<g class="m" font-size="20">
+<rect x="72" y="254" width="640" height="60" rx="12" fill="#ffffff" stroke="#cdd1d6"/>
+<text x="96" y="291" fill="#ff6a52">$</text>
+<text x="120" y="291" fill="#101214">npx skills add wd-shamim/evergreen-seo-writer</text>
+<rect class="cur" x="674" y="273" width="11" height="23" fill="#ff6a52"/>
+</g>
+<g clip-path="url(#page)">
+<rect x="838" y="40" width="352" height="320" fill="#ffffff"/>
+<g fill="#3a3f46">
+<rect x="872" y="70" width="190" height="16" rx="8"/>
+<g opacity=".62"><rect x="872" y="106" width="250" height="9" rx="4.5"/><rect x="872" y="130" width="236" height="9" rx="4.5"/><rect x="872" y="154" width="250" height="9" rx="4.5"/><rect x="872" y="178" width="168" height="9" rx="4.5"/></g>
+</g>
+<g fill="none" stroke="#3a3f46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M1142 110l5 5 10-11"/><path d="M1142 134l5 5 10-11"/><path d="M1142 158l5 5 10-11"/><path d="M1142 182l5 5 10-11"/></g>
+<rect x="862" y="214" width="304" height="122" rx="12" fill="#101214"/>
+<rect class="ring" x="862" y="214" width="304" height="122" rx="12" fill="none" stroke="#ff6a52" stroke-width="3"/>
+<text class="s" x="882" y="244" font-size="17" font-weight="600" fill="#f6f3ea">Last checked</text>
+<g class="m" font-size="15" fill="#a9aeb5"><text x="882" y="272">time</text><text x="882" y="296">price</text><text x="882" y="320">channel</text></g>
+<g fill="#ff6a52"><rect x="970" y="262" width="118" height="9" rx="4.5"/><rect x="970" y="286" width="74" height="9" rx="4.5"/><rect x="970" y="310" width="150" height="9" rx="4.5"/></g>
+<g class="scan"><rect x="838" y="40" width="352" height="60" fill="url(#beam)"/><rect x="838" y="99" width="352" height="2" fill="#ff6a52"/></g>
+</g><rect x="838" y="40" width="352" height="320" rx="16" fill="none" stroke="#cdd1d6" stroke-width="1.5"/></svg>
